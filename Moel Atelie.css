@@ -1,0 +1,80 @@
+body {
+  margin: 0;
+  background-color: #FAF9F6;
+  font-family: 'Poppins', sans-serif;
+  color: #2B2B2B;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid #EAEAEA;
+}
+
+.logo {
+  width: 180px;
+}
+
+/* BANNER */
+.banner img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* PRODUCT */
+.products {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 40px;
+  flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  width: 230px;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  border-left: 5px solid #D6A77A;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* IMAGE */
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* TITLE */
+.card h3 {
+  font-family: 'Playfair Display', serif;
+  font-size: 18px;
+}
+
+/* PRICE */
+.price {
+  color: #D6A77A;
+  font-weight: bold;
+}
+
+/* BUTTON */
+button {
+  background-color: #D6A77A;
+  color: #FFFFFF;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #c2956b;
+}
